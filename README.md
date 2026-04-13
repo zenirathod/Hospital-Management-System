@@ -1,153 +1,150 @@
-🏥 Full Stack Hospital Management System
+# 🏥 Hospital Management System (MERN Stack)
 
-A complete MERN Stack web application that allows patients to view doctors, book appointments, and view hospital insights through an admin dashboard.
+A full-stack Hospital Management System that allows patients to book appointments, view doctors, and manage healthcare services online.
 
-This project demonstrates full-stack development, REST APIs, MongoDB integration, and modern React UI.
+This project is built using the **MERN Stack** (MongoDB, Express, React, Node.js).
 
-✨ Features
+---
 
-👩‍⚕️ Patient Side (Frontend)
+## ✨ Features
 
-View available doctors
+### 👨‍⚕️ Patient Side
+- View list of doctors
+- Book appointment with doctor
+- View booked appointments
+- Responsive modern UI
 
-Doctor details (department, specialization, education, availability)
+### 🧑‍💻 Backend
+- REST API built with Express & Node
+- MongoDB database integration
+- Store doctors and appointments
+- CORS enabled for frontend communication
 
-Book appointments
+---
 
-Responsive UI using React
+## 🛠️ Tech Stack
 
-Navigation with React Router
+**Frontend**
+- React (Vite)
+- React Router
+- Axios
+- CSS
 
-⚙️ Backend (API)
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-RESTful API using Node.js & Express
+---
 
-MongoDB database integration
+## 📁 Project Structure
 
-Doctor & Appointment models
-
-Seeded doctors data
-
-Error handling & middleware
-
-📊 Hospital Dashboard (Insights)
-
-Charts & analytics dashboard
-
-Performance overview
-
-Visual representation of hospital data
-
-🧠 Tech Stack
-
-Frontend:
-
-React (Vite)
-
-React Router
-
-Axios
-
-CSS / Flexbox / Grid
-
-Backend:
-
-Node.js
-
-Express.js
-
-MongoDB
-
-Mongoose
-
-CORS & dotenv
-
-Tools:
-
-Git & GitHub
-
-VS Code
-
-Postman
-
-📁 Project Structure
-
-Hospital-Management-System
-
+```
+Hospital-Management-System/
 │
-
-├── frontend        → React Application
-
-│   ├── src
-
+├── backend/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
 │   └── package.json
-
 │
-
-├── backend         → Node/Express API
-
-│   ├── controllers
-
-│   ├── models
-
-│   ├── routes
-
-│   ├── config
-
-│   └── server.js
-
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
 │
-
 └── README.md
+```
 
-⚙️ How to Run Locally
+---
 
-1️⃣ Clone the Repository
+## ⚙️ Installation & Setup
 
+### 1️⃣ Clone the repository
+
+```bash
 git clone https://github.com/zenirathod/Hospital-Management-System.git
-
 cd Hospital-Management-System
+```
 
-2️⃣ Run Backend
+---
 
+### 2️⃣ Setup Backend
+
+```bash
 cd backend
-
 npm install
+```
 
-npm run dev
+Create a **.env** file inside backend folder:
+
+```
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+Run backend server:
+
+```bash
+npm start
+```
 
 Backend runs on:
-
+```
 http://localhost:5000
+```
 
-3️⃣ Run Frontend
+---
+
+### 3️⃣ Setup Frontend
 
 Open new terminal:
 
+```bash
 cd frontend
-
 npm install
-
 npm run dev
+```
 
 Frontend runs on:
-
+```
 http://localhost:5173
+```
 
-🔮 Future Improvements
+---
 
-Authentication (Login/Register)
+## 🔗 API Endpoints
 
-Admin panel
+### Doctors
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/doctors | Get all doctors |
 
-Online payments
+### Appointments
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | /api/appointments | Book appointment |
+| GET | /api/appointments | Get all appointments |
 
-Email notifications
+---
 
-Deployment (coming soon 🚀)
+## 🚀 Future Improvements
 
-🙋‍♀️ Author
+- Admin dashboard
+- Authentication (Login/Signup)
+- Doctor availability schedule
+- Email notifications
+- Online payments
 
-Zeni Rathod
+---
+
+## 👩‍💻 Author
+
+**Zeni Rathod**
+
+---
+
+## ⭐ Support
 
 If you like this project, give it a ⭐ on GitHub!
